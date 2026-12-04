@@ -18,6 +18,7 @@ Portal único reunindo os laboratórios interativos desenvolvidos como material 
 | **Demo 4** | Aula 2 | Ataques de Rede (UNSW-NB15), 2 Camadas & Ensembles | [Abrir Demo 4](https://demo4-attack-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo4-attack-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo4_Attack_Detection.ipynb) |
 | **Demo 5** | Aula 2 | Agrupamento (K-Means), PCA & Isolation Forest | [Abrir Demo 5](https://demo5-clustering-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo5-clustering-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo5_Agrupamento_KDD99.ipynb) |
 | **Demo 6** | Aula 3 | CNN Multirrótulo & Avaliação Defensiva de CAPTCHA | [Abrir Demo 6](https://demo6-cnn-captcha-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo6-cnn-captcha-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo6_CNN_reCAPTCHA.ipynb) |
+| **Demo 7** | Aula 3 | Atenção (Q, K, V), Multi-Head & Transformers contra Spam | [Abrir Demo 7](https://demo7-transformers-spam-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo7-transformers-spam-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo7_Atencao_Transformers.ipynb) |
 
 ## Licença
 Distribuído sob licença [MIT](LICENSE).
