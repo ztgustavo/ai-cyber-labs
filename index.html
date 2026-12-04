@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)</title>
-  <meta name="description" content="Laboratórios interativos no navegador (Aulas 2 e 3: Demos 1 a 7) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
+  <meta name="description" content="Laboratórios interativos no navegador (Aulas 2 e 3: Demos 1 a 9) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
   <meta property="og:title" content="Laboratórios Interativos — IA Aplicada à Cibersegurança">
-  <meta property="og:description" content="Laboratórios interativos no navegador (Demos 1 a 7) com Tour Guiado passo a passo e Quiz — baseados nas Aulas 2 e 3 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
+  <meta property="og:description" content="Laboratórios interativos no navegador (Demos 1 a 9) com Tour Guiado passo a passo e Quiz — baseados nas Aulas 2 e 3 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ztgustavo.github.io/ai-cyber-labs/">
   <style>
@@ -408,7 +408,7 @@
       <div class="eyebrow">FIAP · MBA em Cyber Security · Aulas 2 e 3 — AI &amp; Robotics Trends</div>
       <h1>Laboratórios Interativos — IA Aplicada à Cibersegurança</h1>
       <p class="subtitle">
-        Coleção de laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede, agrupamento sem rótulo e Deep Learning (CNNs).
+        Coleção de laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede, agrupamento sem rótulo, Deep Learning (CNNs, Transformers, Difusão) e ataques adversariais.
       </p>
       <p class="credit-line">
         Baseado no material aberto do <strong>Prof. Dr. Ahirton Lopes</strong> —
@@ -583,8 +583,8 @@
 
     <section aria-labelledby="aula3-heading" style="margin-top: 30px;">
       <div class="section-head">
-        <h2 id="aula3-heading">Aula 3 — Deep Learning, Visão Computacional &amp; Ataques (em expansão)</h2>
-        <span>Redes neurais convolucionais e avaliação defensiva</span>
+        <h2 id="aula3-heading">Aula 3 — Deep Learning, IA Generativa &amp; Ataques Adversariais (Demos 6 a 9)</h2>
+        <span>CNNs, Transformers, Difusão (Stable Diffusion) e evasão adversarial</span>
       </div>
 
       <div class="labs-list">
@@ -642,6 +642,64 @@
               <a href="https://github.com/ztgustavo/demo7-transformers-spam-lab" target="_blank" rel="noopener noreferrer">Código</a>
               <span>·</span>
               <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo7_Atencao_Transformers.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 8 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num dl">Demo 08</span>
+              <span class="pill dl">Deep Learning · IA Generativa &amp; Difusão</span>
+              <span class="pill">Stable Diffusion 1.5 · 32 imagens reais</span>
+            </div>
+            <h3 class="lab-title">Difusão (Stable Diffusion 1.5), Viés &amp; Proveniência (C2PA)</h3>
+            <p class="lab-desc">
+              Explore como o ruído vira imagem no espaço latente (VAE + DDIM), compare sementes, <em>Guidance Scale</em> (CFG 1,5 a 15,0), custo linear de passos (4 a 50), prompt negativo, auditoria de viés em 8 sementes de <code>"a hacker"</code> e os limites do C2PA contra <em>deepfakes</em> (Caso Arup, 2024).
+            </p>
+            <div class="tags">
+              <span class="tag">Latent Diffusion &amp; CFG</span>
+              <span class="tag">Forward Diffusion ao vivo</span>
+              <span class="tag">Auditoria de Viés</span>
+              <span class="tag">C2PA &amp; SynthID</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo8-diffusion-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 8 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo8-diffusion-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo8_Stable_Diffusion.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 9 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num dl">Demo 09</span>
+              <span class="pill dl">Deep Learning · IA Adversarial &amp; Evasão</span>
+              <span class="pill">CIFAR-10 · FGSM, PGD-10 &amp; Transferência</span>
+            </div>
+            <h3 class="lab-title">Ataque Adversarial (FGSM, PGD-10), Transferibilidade &amp; Defesa</h3>
+            <p class="lab-desc">
+              Veja uma CNN cair de 72,9% para 23,2% com ruído imperceptível (<code>ε = 4/255</code>), teste treino adversarial, comprove como o ataque iterativo PGD-10 quebra defesas FGSM, explore transferência <em>black-box</em> (Modelo A → B) e simule o limiar FP × FN de um detector <em>Feature Squeezing</em>.
+            </p>
+            <div class="tags">
+              <span class="tag">FGSM &amp; Limite ε</span>
+              <span class="tag">PGD-10 Iterativo</span>
+              <span class="tag">Transferibilidade A→B</span>
+              <span class="tag">Detector &amp; NIST AI 100-2</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo9-fgsm-adversarial-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 9 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo9-fgsm-adversarial-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo9_Ataque_Adversarial_FGSM.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
             </div>
           </div>
         </article>
