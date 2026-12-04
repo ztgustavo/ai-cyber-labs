@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)</title>
-  <meta name="description" content="5 laboratórios interativos no navegador (Demos 1 a 5) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar da Aula 2 de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
+  <meta name="description" content="Laboratórios interativos no navegador (Aulas 2 e 3: Demos 1 a 6) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
   <meta property="og:title" content="Laboratórios Interativos — IA Aplicada à Cibersegurança">
-  <meta property="og:description" content="5 labs interativos no navegador (Demos 1 a 5) com Tour Guiado passo a passo e Quiz — baseados na Aula 2 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
+  <meta property="og:description" content="Laboratórios interativos no navegador (Demos 1 a 6) com Tour Guiado passo a passo e Quiz — baseados nas Aulas 2 e 3 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ztgustavo.github.io/ai-cyber-labs/">
   <style>
@@ -221,6 +221,16 @@
       background: var(--purple);
     }
 
+    .demo-num.dl {
+      background: #fb7185;
+    }
+
+    .pill.dl {
+      border-color: rgba(251, 113, 133, 0.4);
+      color: #fecdd3;
+      background: rgba(251, 113, 133, 0.1);
+    }
+
     .pill {
       font-size: 0.74rem;
       font-weight: 600;
@@ -395,10 +405,10 @@
 <body>
   <main class="container">
     <header class="hero">
-      <div class="eyebrow">FIAP · MBA em Cyber Security · Aula 2 — AI &amp; Robotics Trends</div>
+      <div class="eyebrow">FIAP · MBA em Cyber Security · Aulas 2 e 3 — AI &amp; Robotics Trends</div>
       <h1>Laboratórios Interativos — IA Aplicada à Cibersegurança</h1>
       <p class="subtitle">
-        Coleção de 5 laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede e detecção de anomalias sem rótulo.
+        Coleção de laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede, agrupamento sem rótulo e Deep Learning (CNNs).
       </p>
       <p class="credit-line">
         Baseado no material aberto do <strong>Prof. Dr. Ahirton Lopes</strong> —
@@ -419,7 +429,7 @@
 
     <section aria-labelledby="trilha-heading">
       <div class="section-head">
-        <h2 id="trilha-heading">Trilha Recomendada (Demos 1 a 5)</h2>
+        <h2 id="trilha-heading">Aula 2 — Machine Learning Aplicado à Segurança (Demos 1 a 5)</h2>
         <span>Siga na ordem para conectar os conceitos passo a passo</span>
       </div>
 
@@ -571,8 +581,46 @@
       </div>
     </section>
 
+    <section aria-labelledby="aula3-heading" style="margin-top: 30px;">
+      <div class="section-head">
+        <h2 id="aula3-heading">Aula 3 — Deep Learning, Visão Computacional &amp; Ataques (em expansão)</h2>
+        <span>Redes neurais convolucionais e avaliação defensiva</span>
+      </div>
+
+      <div class="labs-list">
+        <!-- Demo 6 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num dl">Demo 06</span>
+              <span class="pill dl">Deep Learning · CNN Multirrótulo</span>
+              <span class="pill">ReCAPTCHAv2-29k · 1,37M parâmetros</span>
+            </div>
+            <h3 class="lab-title">CNN Multirrótulo &amp; Avaliação Defensiva de CAPTCHA</h3>
+            <p class="lab-desc">
+              Veja como a mesma CNN entrega 92,7% por rótulo, 70,3% de acerto exato e 51,7% de passagem em grades 3×3 (chegando a 77,3% em hidrantes). Teste <code>class_weight</code>, <em>Data Augmentation</em>, limiar por classe, grades 4×4 e o Raio-X interativo de <code>Conv2D + MaxPooling</code>.
+            </p>
+            <div class="tags">
+              <span class="tag">Conv2D &amp; MaxPooling</span>
+              <span class="tag">Sigmoid × Softmax</span>
+              <span class="tag">Grade 3×3 / 4×4</span>
+              <span class="tag">Avaliação Defensiva</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo6-cnn-captcha-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 6 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo6-cnn-captcha-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo6_CNN_reCAPTCHA.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section class="features-box" aria-label="Recursos disponíveis em todos os laboratórios">
-      <h3>Presente em todos os 5 laboratórios</h3>
+      <h3>Presente em todos os laboratórios</h3>
       <div class="features-grid">
         <div class="feat-item">
           <strong>🧭 Tour Guiado em 8 passos</strong>

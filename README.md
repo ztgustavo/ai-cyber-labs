@@ -1,6 +1,6 @@
 # Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)
 
-Portal único reunindo os **5 laboratórios interativos** desenvolvidos como material complementar de estudo para a **Aula 2 — Artificial Intelligence & Robotics Trends** (MBA em Cyber Security — FIAP).
+Portal único reunindo os laboratórios interativos desenvolvidos como material complementar de estudo para **Artificial Intelligence & Robotics Trends** (MBA em Cyber Security — FIAP, Aulas 2 e 3).
 
 🌐 **Acesse o portal diretamente no navegador:** https://ztgustavo.github.io/ai-cyber-labs/
 
@@ -10,13 +10,14 @@ Portal único reunindo os **5 laboratórios interativos** desenvolvidos como mat
 
 ## Laboratórios incluídos
 
-| Demo | Tema | Laboratório (Streamlit) | Código | Notebook Original |
-| :--- | :--- | :--- | :--- | :--- |
-| **Demo 1** | URLs Maliciosas & TF-IDF | [Abrir Demo 1](https://demo1-phishing-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo1-phishing-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo1_URL_Phishing_Classifier.ipynb) |
-| **Demo 2** | Mundo Real (PhiUSIIL), Viés de Coleta & Evasão | [Abrir Demo 2](https://demo2-phishing-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo2-phishing-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo2_URL_Phishing_PhiUSIIL.ipynb) |
-| **Demo 3** | Fraude em Pagamentos, Vazamento & Custo Financeiro | [Abrir Demo 3](https://demo3-fraud-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo3-fraud-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo3_Fraud_Detection.ipynb) |
-| **Demo 4** | Ataques de Rede (UNSW-NB15), 2 Camadas & Ensembles | [Abrir Demo 4](https://demo4-attack-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo4-attack-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo4_Attack_Detection.ipynb) |
-| **Demo 5** | Agrupamento (K-Means), PCA & Isolation Forest | [Abrir Demo 5](https://demo5-clustering-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo5-clustering-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo5_Agrupamento_KDD99.ipynb) |
+| Demo | Aula | Tema | Laboratório (Streamlit) | Código | Notebook Original |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Demo 1** | Aula 2 | URLs Maliciosas & TF-IDF | [Abrir Demo 1](https://demo1-phishing-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo1-phishing-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo1_URL_Phishing_Classifier.ipynb) |
+| **Demo 2** | Aula 2 | Mundo Real (PhiUSIIL), Viés de Coleta & Evasão | [Abrir Demo 2](https://demo2-phishing-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo2-phishing-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo2_URL_Phishing_PhiUSIIL.ipynb) |
+| **Demo 3** | Aula 2 | Fraude em Pagamentos, Vazamento & Custo Financeiro | [Abrir Demo 3](https://demo3-fraud-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo3-fraud-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo3_Fraud_Detection.ipynb) |
+| **Demo 4** | Aula 2 | Ataques de Rede (UNSW-NB15), 2 Camadas & Ensembles | [Abrir Demo 4](https://demo4-attack-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo4-attack-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo4_Attack_Detection.ipynb) |
+| **Demo 5** | Aula 2 | Agrupamento (K-Means), PCA & Isolation Forest | [Abrir Demo 5](https://demo5-clustering-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo5-clustering-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo5_Agrupamento_KDD99.ipynb) |
+| **Demo 6** | Aula 3 | CNN Multirrótulo & Avaliação Defensiva de CAPTCHA | [Abrir Demo 6](https://demo6-cnn-captcha-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo6-cnn-captcha-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo6_CNN_reCAPTCHA.ipynb) |
 
 ## Licença
 Distribuído sob licença [MIT](LICENSE).
