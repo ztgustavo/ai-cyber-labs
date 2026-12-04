@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)</title>
+  <meta name="description" content="5 laboratórios interativos no navegador (Demos 1 a 5) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar da Aula 2 de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
+  <meta property="og:title" content="Laboratórios Interativos — IA Aplicada à Cibersegurança">
+  <meta property="og:description" content="5 labs interativos no navegador (Demos 1 a 5) com Tour Guiado passo a passo e Quiz — baseados na Aula 2 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ztgustavo.github.io/ai-cyber-labs/">
+  <style>
+    :root {
+      --bg: #0e1117;
+      --surface: #161b26;
+      --surface-hover: #1b2232;
+      --border: #2b354b;
+      --border-hover: #3b4a68;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-soft: #cbd5e1;
+      --accent: #38bdf8;
+      --accent-bg: #12263f;
+      --accent-border: #2563eb;
+      --amber: #f59e0b;
+      --amber-bg: #231a08;
+      --amber-text: #fde68a;
+      --green: #4ade80;
+      --purple: #c084fc;
+      --purple-bg: #26183b;
+      --purple-border: #7e22ce;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 36px 20px 52px;
+    }
+
+    /* Header */
+    .hero {
+      margin-bottom: 24px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-bg);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.65rem, 3.2vw, 2.3rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+
+    .subtitle {
+      margin: 0 0 14px;
+      font-size: 1rem;
+      color: var(--text-soft);
+      max-width: 78ch;
+    }
+
+    .credit-line {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    /* Info Strip */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin: 22px 0 30px;
+    }
+
+    .tip-box {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 0.88rem;
+      line-height: 1.48;
+    }
+
+    .tip-box.tour {
+      background: var(--amber-bg);
+      border: 1px solid rgba(245, 158, 11, 0.55);
+      border-left: 4px solid var(--amber);
+      color: #fef3c7;
+    }
+
+    .tip-box.cloud {
+      background: #121a2a;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      color: var(--text-soft);
+    }
+
+    .tip-title {
+      font-weight: 700;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .tip-box.tour .tip-title {
+      color: var(--amber-text);
+    }
+
+    .tip-box.cloud .tip-title {
+      color: #7dd3fc;
+    }
+
+    /* Section Title */
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .section-head span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Lab Cards */
+    .labs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .lab-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 16px 24px;
+      align-items: center;
+      transition: border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .lab-card:hover {
+      border-color: var(--border-hover);
+      background: var(--surface-hover);
+    }
+
+    .lab-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .demo-num {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #0e1117;
+      background: var(--accent);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .demo-num.unsup {
+      background: var(--purple);
+    }
+
+    .pill {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      background: #111622;
+    }
+
+    .pill.sup {
+      border-color: rgba(56, 189, 248, 0.35);
+      color: #bae6fd;
+      background: rgba(56, 189, 248, 0.08);
+    }
+
+    .pill.unsup {
+      border-color: rgba(192, 132, 252, 0.4);
+      color: #e9d5ff;
+      background: rgba(192, 132, 252, 0.1);
+    }
+
+    .lab-title {
+      margin: 0 0 6px;
+      font-size: 1.15rem;
+      line-height: 1.3;
+      color: var(--text);
+    }
+
+    .lab-desc {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      color: var(--text-soft);
+      max-width: 68ch;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      background: #10141e;
+      border: 1px solid #242d40;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .lab-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 8px;
+      min-width: 196px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 6px;
+      background: #0284c7;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.9rem;
+      padding: 11px 16px;
+      border-radius: 8px;
+      border: 1px solid #38bdf8;
+      text-align: center;
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn-primary:hover {
+      background: #0369a1;
+      text-decoration: none;
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+    }
+
+    .sub-links {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .sub-links a {
+      color: var(--text-muted);
+    }
+
+    .sub-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Features Summary */
+    .features-box {
+      margin-top: 28px;
+      background: #121722;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+
+    .features-box h3 {
+      margin: 0 0 10px;
+      font-size: 0.96rem;
+      color: var(--text);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .feat-item {
+      font-size: 0.85rem;
+      color: var(--text-soft);
+    }
+
+    .feat-item strong {
+      display: block;
+      color: var(--text);
+      margin-bottom: 2px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    footer p {
+      margin: 0 0 6px;
+    }
+
+    @media (max-width: 780px) {
+      .container {
+        padding: 24px 16px 40px;
+      }
+
+      .tips-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .lab-card {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 18px 16px;
+      }
+
+      .lab-actions {
+        min-width: 0;
+        width: 100%;
+      }
+
+      .features-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="eyebrow">FIAP · MBA em Cyber Security · Aula 2 — AI &amp; Robotics Trends</div>
+      <h1>Laboratórios Interativos — IA Aplicada à Cibersegurança</h1>
+      <p class="subtitle">
+        Coleção de 5 laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede e detecção de anomalias sem rótulo.
+      </p>
+      <p class="credit-line">
+        Baseado no material aberto do <strong>Prof. Dr. Ahirton Lopes</strong> —
+        <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends" target="_blank" rel="noopener noreferrer">ahirtonlopes/AI-and-Robotics-Trends</a>.
+      </p>
+    </header>
+
+    <section class="tips-grid" aria-label="Orientações de uso">
+      <div class="tip-box tour">
+        <span class="tip-title">🧭 Como estudar em cada laboratório</span>
+        Ao abrir qualquer demo, clique no botão âmbar <strong>Tour Guiado (Passo a passo)</strong> no topo da página para percorrer gráficos, tabelas e conceitos na ordem certa, ou abra o <strong>Guia de Estudo &amp; Quiz</strong> para revisar a teoria.
+      </div>
+      <div class="tip-box cloud">
+        <span class="tip-title">⏱️ Aviso sobre o servidor gratuito</span>
+        Os laboratórios rodam no Streamlit Community Cloud. Se algum link ficar sem visitas por um período, o servidor entra em hibernação — clique em <strong>“Yes, get this app back up!”</strong> e aguarde cerca de 15 segundos.
+      </div>
+    </section>
+
+    <section aria-labelledby="trilha-heading">
+      <div class="section-head">
+        <h2 id="trilha-heading">Trilha Recomendada (Demos 1 a 5)</h2>
+        <span>Siga na ordem para conectar os conceitos passo a passo</span>
+      </div>
+
+      <div class="labs-list">
+        <!-- Demo 1 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num">Demo 01</span>
+              <span class="pill sup">Aprendizado Supervisionado</span>
+              <span class="pill">URLs · TF-IDF + Regressão Logística</span>
+            </div>
+            <h3 class="lab-title">URLs Maliciosas &amp; TF-IDF</h3>
+            <p class="lab-desc">
+              Entenda como um modelo transforma texto de URL em números (n-gramas de caracteres + TF-IDF), como o limiar de decisão (threshold) controla o equilíbrio entre falsos positivos e falsos negativos, e teste qualquer URL ao vivo.
+            </p>
+            <div class="tags">
+              <span class="tag">TF-IDF (char n-grams)</span>
+              <span class="tag">Precision × Recall</span>
+              <span class="tag">Matriz de Confusão</span>
+              <span class="tag">Threshold</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo1-phishing-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 1 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo1-phishing-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo1_URL_Phishing_Classifier.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 2 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num">Demo 02</span>
+              <span class="pill sup">Aprendizado Supervisionado</span>
+              <span class="pill">PhiUSIIL · 235k URLs</span>
+            </div>
+            <h3 class="lab-title">Mundo Real (PhiUSIIL), Viés de Coleta &amp; Evasão</h3>
+            <p class="lab-desc">
+              Veja por que um classificador que parece acertar 99% pode estar trapaceando usando atalhos de coleta (como <code>https://</code> e <code>www.</code>) e o que acontece quando um atacante remove esses sinais óbvios para evadir a detecção.
+            </p>
+            <div class="tags">
+              <span class="tag">Viés de Coleta</span>
+              <span class="tag">Atalho Espúrio</span>
+              <span class="tag">Teste de Evasão</span>
+              <span class="tag">Comparação de Modelos</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo2-phishing-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 2 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo2-phishing-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo2_URL_Phishing_PhiUSIIL.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 3 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num">Demo 03</span>
+              <span class="pill sup">Aprendizado Supervisionado</span>
+              <span class="pill">PaySim · Fraude em Pagamentos</span>
+            </div>
+            <h3 class="lab-title">Fraude em Pagamentos, Vazamento de Dados &amp; Custo Financeiro</h3>
+            <p class="lab-desc">
+              Experimente o perigo do vazamento de dados (<em>data leakage</em> com 100% artificial), o erro de dividir séries temporais aleatoriamente e como otimizar o limiar pelo custo real em reais (fraude perdida vs. bloqueio de cliente legítimo).
+            </p>
+            <div class="tags">
+              <span class="tag">Data Leakage</span>
+              <span class="tag">Split Temporal</span>
+              <span class="tag">Desbalanceamento Extremo</span>
+              <span class="tag">Otimização de Custo</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo3-fraud-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 3 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo3-fraud-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo3_Fraud_Detection.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 4 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num">Demo 04</span>
+              <span class="pill sup">Aprendizado Supervisionado</span>
+              <span class="pill">UNSW-NB15 · 9 Famílias de Ataque</span>
+            </div>
+            <h3 class="lab-title">Ataques de Rede, 2 Camadas &amp; Ensembles</h3>
+            <p class="lab-desc">
+              Compare modelos lineares e ensembles de árvores (Random Forest, HistGradientBoosting, LightGBM, XGBoost), analise a arquitetura de SOC em 2 camadas (triagem binária + classificação da família) e o impacto de ataques raros no Macro-F1.
+            </p>
+            <div class="tags">
+              <span class="tag">Ensembles (RF/GBM)</span>
+              <span class="tag">Triagem em 2 Camadas</span>
+              <span class="tag">Macro-F1</span>
+              <span class="tag">Ataques Raros</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo4-attack-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 4 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo4-attack-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo4_Attack_Detection.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 5 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num unsup">Demo 05</span>
+              <span class="pill unsup">Não Supervisionado &amp; Anomalias</span>
+              <span class="pill">KDD Cup 99 · SA e SF</span>
+            </div>
+            <h3 class="lab-title">Agrupamento (K-Means), PCA &amp; Isolation Forest sem Rótulo</h3>
+            <p class="lab-desc">
+              Descubra o que algoritmos encontram quando nunca veem o gabarito: escolha de <code>K</code> (Cotovelo × Silhouette), colapso de escala sem <code>StandardScaler</code>, limites da regra “grupo pequeno = ataque” e o ganho da Isolation Forest semi-supervisionada.
+            </p>
+            <div class="tags">
+              <span class="tag">K-Means &amp; Escala</span>
+              <span class="tag">PCA 2D</span>
+              <span class="tag">Heurística Portnoy</span>
+              <span class="tag">Isolation Forest</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo5-clustering-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 5 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo5-clustering-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo5_Agrupamento_KDD99.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="features-box" aria-label="Recursos disponíveis em todos os laboratórios">
+      <h3>Presente em todos os 5 laboratórios</h3>
+      <div class="features-grid">
+        <div class="feat-item">
+          <strong>🧭 Tour Guiado em 8 passos</strong>
+          Cartões destacados em âmbar guiam o olhar diretamente para cada gráfico, métrica e tabela da página.
+        </div>
+        <div class="feat-item">
+          <strong>📘 Guia de Estudo &amp; Quiz</strong>
+          Glossário completo sem jargão solto, manual dos controles e quiz de múltipla escolha com correção imediata.
+        </div>
+        <div class="feat-item">
+          <strong>🎛️ Exercícios do notebook ao vivo</strong>
+          Cenários prontos (presets) e controles livres para reproduzir todos os exercícios propostos em aula.
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        <strong>Créditos:</strong> material complementar de estudo adaptado do repositório aberto do
+        <strong>Prof. Dr. Ahirton Lopes</strong> —
+        <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends" target="_blank" rel="noopener noreferrer">ahirtonlopes/AI-and-Robotics-Trends</a>
+        (MBA em Cyber Security — FIAP, turma 11SEGR).
+      </p>
+      <p>
+        Organização e adaptação interativa por <a href="https://github.com/ztgustavo" target="_blank" rel="noopener noreferrer">Gustavo (@ztgustavo)</a> ·
+        Código deste portal em <a href="https://github.com/ztgustavo/ai-cyber-labs" target="_blank" rel="noopener noreferrer">ztgustavo/ai-cyber-labs</a> sob
+        <a href="https://github.com/ztgustavo/ai-cyber-labs/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">licença MIT</a>.
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
