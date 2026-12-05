@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)</title>
-  <meta name="description" content="Laboratórios interativos no navegador (Aulas 2 e 3: Demos 1 a 9) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
+  <meta name="description" content="Laboratórios interativos no navegador (Aulas 2, 3 e 4: Demos 1 a 13) com Tour Guiado passo a passo, Guia de Estudo e Quiz — material complementar de AI & Robotics Trends (MBA em Cyber Security — FIAP).">
   <meta property="og:title" content="Laboratórios Interativos — IA Aplicada à Cibersegurança">
-  <meta property="og:description" content="Laboratórios interativos no navegador (Demos 1 a 9) com Tour Guiado passo a passo e Quiz — baseados nas Aulas 2 e 3 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
+  <meta property="og:description" content="Laboratórios interativos no navegador (Demos 1 a 13) com Tour Guiado passo a passo e Quiz — baseados nas Aulas 2, 3 e 4 do Prof. Dr. Ahirton Lopes (FIAP MBA Cyber Security).">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ztgustavo.github.io/ai-cyber-labs/">
   <style>
@@ -231,6 +231,16 @@
       background: rgba(251, 113, 133, 0.1);
     }
 
+    .demo-num.agent {
+      background: #4ade80;
+    }
+
+    .pill.agent {
+      border-color: rgba(74, 222, 128, 0.4);
+      color: #bbf7d0;
+      background: rgba(74, 222, 128, 0.1);
+    }
+
     .pill {
       font-size: 0.74rem;
       font-weight: 600;
@@ -405,10 +415,10 @@
 <body>
   <main class="container">
     <header class="hero">
-      <div class="eyebrow">FIAP · MBA em Cyber Security · Aulas 2 e 3 — AI &amp; Robotics Trends</div>
+      <div class="eyebrow">FIAP · MBA em Cyber Security · Aulas 2, 3 e 4 (Completo) — AI &amp; Robotics Trends</div>
       <h1>Laboratórios Interativos — IA Aplicada à Cibersegurança</h1>
       <p class="subtitle">
-        Coleção de laboratórios web interativos (sem instalação, prontos para computador e celular) que transformam os notebooks da disciplina em experimentos práticos sobre detecção de phishing, fraude financeira, ataques de rede, agrupamento sem rótulo, Deep Learning (CNNs, Transformers, Difusão) e ataques adversariais.
+        Coleção completa de 13 laboratórios web interativos (sem instalação e sem API key, prontos para computador e celular) cobrindo Machine Learning supervisionado e não supervisionado, Deep Learning, IA Generativa, ataques adversariais, Agentes de SOC, correção de vulnerabilidades e replay de logs reais.
       </p>
       <p class="credit-line">
         Baseado no material aberto do <strong>Prof. Dr. Ahirton Lopes</strong> —
@@ -700,6 +710,131 @@
               <a href="https://github.com/ztgustavo/demo9-fgsm-adversarial-lab" target="_blank" rel="noopener noreferrer">Código</a>
               <span>·</span>
               <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo9_Ataque_Adversarial_FGSM.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="aula4-heading" style="margin-top: 30px;">
+      <div class="section-head">
+        <h2 id="aula4-heading">Aula 4 — Agentes de IA, Validação &amp; Engenharia de Detecção (Demos 10 a 13)</h2>
+        <span>Triagem de SOC, correção de vulnerabilidades, regras em JSON e replay Sysmon real</span>
+      </div>
+
+      <div class="labs-list">
+        <!-- Demo 10 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num agent">Demo 10</span>
+              <span class="pill agent">Agentes de IA · Triagem de SOC</span>
+              <span class="pill">12 alertas RFC 5737 · HITL &amp; Estabilidade</span>
+            </div>
+            <h3 class="lab-title">Agente de Triagem de Alertas de SOC (Ferramentas, HITL &amp; Prompt Injection)</h3>
+            <p class="lab-desc">
+              Acompanhe o laço completo (Pensar → Ferramenta → Observar → Concluir) sobre 12 alertas sintéticos, compare contra o baseline de IP (Recall 66,7%), teste <code>MAX_PASSOS=2</code>, fila de aprovação humana, instabilidade em <code>A-107</code> e ataque de <em>Prompt Injection</em> indireta em logs.
+            </p>
+            <div class="tags">
+              <span class="tag">Laço do Agente</span>
+              <span class="tag">Humano no Laço (HITL)</span>
+              <span class="tag">Estabilidade A-107</span>
+              <span class="tag">Prompt Injection em Logs</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo10-soc-agent-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 10 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo10-soc-agent-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo10_Agente_Triagem_SOC.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 11 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num agent">Demo 11</span>
+              <span class="pill agent">Agentes de IA · AppSec &amp; Validador</span>
+              <span class="pill">5 falhas clássicas · Subprocesso isolado</span>
+            </div>
+            <h3 class="lab-title">Agente que Acha e Corrige Vulnerabilidades com Validador Isolado</h3>
+            <p class="lab-desc">
+              Execute ao vivo o validador em subprocesso sobre SQLi, Command Injection, Path Traversal, Segredo e <code>eval</code>. Compare o placar do Slide 39 (3/5) × correções dos Ex. 7 e 8 (5/5), revise diffs humanos, teste um patch “trapaceiro” contra 2º exploit e explore CodeMender, AIxCC e ARTEMIS.
+            </p>
+            <div class="tags">
+              <span class="tag">Validador Isolado</span>
+              <span class="tag">Revisão Humana de Diff</span>
+              <span class="tag">2º Exploit / Causa-Raiz</span>
+              <span class="tag">CodeMender &amp; ARTEMIS</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo11-vuln-fix-agent-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 11 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo11-vuln-fix-agent-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo11_Agente_Corrige_Vulnerabilidade.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 12 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num agent">Demo 12</span>
+              <span class="pill agent">GenAI · Detecção como Código</span>
+              <span class="pill">Motor Seguro JSON · 452 + 452 eventos</span>
+            </div>
+            <h3 class="lab-title">O LLM Escreve Regras de Detecção em JSON e os Dados Medem</h3>
+            <p class="lab-desc">
+              Reproduza ao vivo a evolução por rodadas do Slide 45 (PowerShell F1 0,96 → regressão 0,59 e Recall 0,83 em logs novos), descubra o risco de isentar <code>svc_automacao</code>, escreva sua própria regra JSON no motor seguro e simule a falácia da taxa-base em 100.000 eventos.
+            </p>
+            <div class="tags">
+              <span class="tag">Motor Seguro JSON</span>
+              <span class="tag">Armadilhas Benignas</span>
+              <span class="tag">Editor de Regras ao Vivo</span>
+              <span class="tag">Prevalência &amp; FPR</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo12-detection-rules-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 12 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo12-detection-rules-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo12_LLM_Regras_Deteccao.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Demo 13 -->
+        <article class="lab-card">
+          <div>
+            <div class="lab-meta">
+              <span class="demo-num agent">Demo 13</span>
+              <span class="pill agent">Telemetria Real · Replay Sysmon</span>
+              <span class="pill">splunk/attack_data (Apache-2.0) · 21.926 ev</span>
+            </div>
+            <h3 class="lab-title">Replay de Logs Reais (Sysmon): a Regra do LLM contra Telemetria de Verdade</h3>
+            <p class="lab-desc">
+              Teste ao vivo nos 406 eventos EventID 1 reais (split temporal 203/203) por que a regra da Demo 12 cai para Recall 0,15, como a substring <code>powershell</code> gera 50 FPs com <code>splunk-powershell.exe</code>, o desempenho da regra do LLM (Slide 47) e os limites do gabarito declarado.
+            </p>
+            <div class="tags">
+              <span class="tag">Sysmon EventID 1</span>
+              <span class="tag">Split Temporal Real</span>
+              <span class="tag">splunk-powershell.exe</span>
+              <span class="tag">Gabarito Declarado</span>
+            </div>
+          </div>
+          <div class="lab-actions">
+            <a class="btn-primary" href="https://demo13-sysmon-replay-lab.streamlit.app/" target="_blank" rel="noopener noreferrer">Abrir Demo 13 ↗</a>
+            <div class="sub-links">
+              <a href="https://github.com/ztgustavo/demo13-sysmon-replay-lab" target="_blank" rel="noopener noreferrer">Código</a>
+              <span>·</span>
+              <a href="https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo13_Replay_Logs_Reais.ipynb" target="_blank" rel="noopener noreferrer">Notebook original</a>
             </div>
           </div>
         </article>

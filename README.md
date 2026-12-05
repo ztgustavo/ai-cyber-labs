@@ -1,6 +1,6 @@
 # Laboratórios Interativos — IA Aplicada à Cibersegurança (FIAP MBA)
 
-Portal único reunindo os laboratórios interativos desenvolvidos como material complementar de estudo para **Artificial Intelligence & Robotics Trends** (MBA em Cyber Security — FIAP, Aulas 2 e 3).
+Portal único reunindo todos os **13 laboratórios interativos** desenvolvidos como material complementar de estudo para **Artificial Intelligence & Robotics Trends** (MBA em Cyber Security — FIAP, Aulas 2, 3 e 4).
 
 🌐 **Acesse o portal diretamente no navegador:** https://ztgustavo.github.io/ai-cyber-labs/
 
@@ -21,6 +21,10 @@ Portal único reunindo os laboratórios interativos desenvolvidos como material 
 | **Demo 7** | Aula 3 | Atenção (Q, K, V), Multi-Head & Transformers contra Spam | [Abrir Demo 7](https://demo7-transformers-spam-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo7-transformers-spam-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo7_Atencao_Transformers.ipynb) |
 | **Demo 8** | Aula 3 | Difusão (Stable Diffusion 1.5), Viés & Proveniência (C2PA) | [Abrir Demo 8](https://demo8-diffusion-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo8-diffusion-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo8_Stable_Diffusion.ipynb) |
 | **Demo 9** | Aula 3 | Ataque Adversarial (FGSM, PGD-10), Transferibilidade & Defesa | [Abrir Demo 9](https://demo9-fgsm-adversarial-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo9-fgsm-adversarial-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo9_Ataque_Adversarial_FGSM.ipynb) |
+| **Demo 10** | Aula 4 | Agente de Triagem de Alertas de SOC (HITL & Prompt Injection) | [Abrir Demo 10](https://demo10-soc-agent-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo10-soc-agent-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo10_Agente_Triagem_SOC.ipynb) |
+| **Demo 11** | Aula 4 | Agente de Vulnerabilidades com Validador Isolado & Diff | [Abrir Demo 11](https://demo11-vuln-fix-agent-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo11-vuln-fix-agent-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo11_Agente_Corrige_Vulnerabilidade.ipynb) |
+| **Demo 12** | Aula 4 | O LLM Escreve Regras de Detecção em JSON e os Dados Medem | [Abrir Demo 12](https://demo12-detection-rules-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo12-detection-rules-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo12_LLM_Regras_Deteccao.ipynb) |
+| **Demo 13** | Aula 4 | Replay de Logs Reais Sysmon (`splunk/attack_data`, Apache-2.0) | [Abrir Demo 13](https://demo13-sysmon-replay-lab.streamlit.app/) | [Repo](https://github.com/ztgustavo/demo13-sysmon-replay-lab) | [Notebook](https://github.com/ahirtonlopes/AI-and-Robotics-Trends/blob/main/Notebooks/Demo13_Replay_Logs_Reais.ipynb) |
 
 ## Licença
 Distribuído sob licença [MIT](LICENSE).
